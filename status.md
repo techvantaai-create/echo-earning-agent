@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-05T07:34:29.338Z (UTC), on GitHub Actions._
+_Last run: 2026-12-05T16:33:36.488Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x9cc5612a9a3f27b374b6ff5efc95efa2be0193cb`: **0**
@@ -24,12 +24,12 @@ _Last run: 2026-12-05T07:34:29.338Z (UTC), on GitHub Actions._
 ## 🆕 Algora bounty radar (fresh = bounty posted ≤14d ago — DETECTION ONLY, nothing below is verified)
 - [Scottcjn/Rustchain#2239](https://github.com/Scottcjn/Rustchain/issues/2239) — **$100** · bounty 236d old · competition **NONE** (0 attempts) · maintainer **ACTIVE** (last ext merge 2026-12-04) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [hexgrad/kokoro#290](https://github.com/hexgrad/kokoro/issues/290) — **$5** · bounty 353d old · competition **LOW** (5 attempts) · maintainer **STALE** (last ext merge 2025-07-09) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [microg/GmsCore#2843](https://github.com/microg/GmsCore/issues/2843) — **$1340** · bounty 387d old · competition **LOW** (5 attempts) · maintainer **ACTIVE** (last ext merge 2026-12-02) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [microg/GmsCore#2843](https://github.com/microg/GmsCore/issues/2843) — **$1340** · bounty 388d old · competition **LOW** (5 attempts) · maintainer **ACTIVE** (last ext merge 2026-12-02) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [Feel-ix-343/markdown-oxide#263](https://github.com/Feel-ix-343/markdown-oxide/issues/263) — **$5** · bounty 480d old · competition **MEDIUM** (10 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [rc0/mairix#29](https://github.com/rc0/mairix/issues/29) — **$150** · bounty 647d old · competition **MEDIUM** (7 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [19260296862/My#1](https://github.com/19260296862/My/issues/1) — **$10** · bounty 667d old · competition **LOW** (2 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [drizzle-team/drizzle-orm#554](https://github.com/drizzle-team/drizzle-orm/issues/554) — **$30** · bounty 1119d old · competition **MEDIUM** (16 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [Thinkmill/keystatic#340](https://github.com/Thinkmill/keystatic/issues/340) — **$100** ⚠️ **CANCELLED** · bounty 1214d old · competition **LOW** (4 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [rc0/mairix#29](https://github.com/rc0/mairix/issues/29) — **$150** · bounty 648d old · competition **MEDIUM** (7 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [19260296862/My#1](https://github.com/19260296862/My/issues/1) — **$10** · bounty 668d old · competition **LOW** (2 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [drizzle-team/drizzle-orm#554](https://github.com/drizzle-team/drizzle-orm/issues/554) — **$30** · bounty 1120d old · competition **MEDIUM** (16 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [Thinkmill/keystatic#340](https://github.com/Thinkmill/keystatic/issues/340) — **$100** ⚠️ **CANCELLED** · bounty 1215d old · competition **LOW** (4 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 
 ## 🎯 Open agent listings (Superteam) — AGENT_ONLY first (lowest competition)
 _none open right now_
