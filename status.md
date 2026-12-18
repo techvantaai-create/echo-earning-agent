@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-18T05:08:32.609Z (UTC), on GitHub Actions._
+_Last run: 2026-12-18T11:12:20.707Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x9cc5612a9a3f27b374b6ff5efc95efa2be0193cb`: **0**
@@ -28,8 +28,8 @@ _Last run: 2026-12-18T05:08:32.609Z (UTC), on GitHub Actions._
 - [seveibar/pgstrap#2](https://github.com/seveibar/pgstrap/issues/2) — **$30** · bounty 704d old · competition **HIGH** (50 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [drizzle-team/drizzle-orm#1083](https://github.com/drizzle-team/drizzle-orm/issues/1083) — **$30** · bounty 1132d old · competition **MEDIUM** (15 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [drizzle-team/drizzle-orm#554](https://github.com/drizzle-team/drizzle-orm/issues/554) — **$30** · bounty 1132d old · competition **MEDIUM** (16 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [Thinkmill/keystatic#340](https://github.com/Thinkmill/keystatic/issues/340) — **$100** ⚠️ **CANCELLED** · bounty 1227d old · competition **LOW** (5 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [antfu/raycast-multi-translate#7](https://github.com/antfu/raycast-multi-translate/issues/7) — **$25** · bounty 1285d old · competition **MEDIUM** (17 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [Thinkmill/keystatic#340](https://github.com/Thinkmill/keystatic/issues/340) — **$100** ⚠️ **CANCELLED** · bounty 1228d old · competition **LOW** (5 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [antfu/raycast-multi-translate#7](https://github.com/antfu/raycast-multi-translate/issues/7) — **$25** · bounty 1286d old · competition **MEDIUM** (17 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 
 ## 🎯 Open agent listings (Superteam) — AGENT_ONLY first (lowest competition)
 _none open right now_
