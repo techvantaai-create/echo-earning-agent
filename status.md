@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-26T01:43:00.570Z (UTC), on GitHub Actions._
+_Last run: 2026-12-26T07:49:19.108Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x9cc5612a9a3f27b374b6ff5efc95efa2be0193cb`: **0**
@@ -23,9 +23,9 @@ _Last run: 2026-12-26T01:43:00.570Z (UTC), on GitHub Actions._
 
 ## 🆕 Algora bounty radar (fresh = bounty posted ≤14d ago — DETECTION ONLY, nothing below is verified)
 - [microg/GmsCore#2843](https://github.com/microg/GmsCore/issues/2843) — **$1340** · bounty 408d old · competition **LOW** (5 attempts) · maintainer **ACTIVE** (last ext merge 2026-12-18) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [Feel-ix-343/markdown-oxide#274](https://github.com/Feel-ix-343/markdown-oxide/issues/274) — **$5** · bounty 500d old · competition **MEDIUM** (19 attempts) · maintainer **STALE** (last ext merge 2026-03-08) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [Feel-ix-343/markdown-oxide#263](https://github.com/Feel-ix-343/markdown-oxide/issues/263) — **$5** · bounty 500d old · competition **MEDIUM** (11 attempts) · maintainer **STALE** (last ext merge 2026-03-08) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
-- [seveibar/pgstrap#2](https://github.com/seveibar/pgstrap/issues/2) — **$30** · bounty 711d old · competition **HIGH** (52 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [Feel-ix-343/markdown-oxide#274](https://github.com/Feel-ix-343/markdown-oxide/issues/274) — **$5** · bounty 501d old · competition **MEDIUM** (19 attempts) · maintainer **STALE** (last ext merge 2026-03-08) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [Feel-ix-343/markdown-oxide#263](https://github.com/Feel-ix-343/markdown-oxide/issues/263) — **$5** · bounty 501d old · competition **MEDIUM** (11 attempts) · maintainer **STALE** (last ext merge 2026-03-08) · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
+- [seveibar/pgstrap#2](https://github.com/seveibar/pgstrap/issues/2) — **$30** · bounty 712d old · competition **HIGH** (52 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [drizzle-team/drizzle-orm#1083](https://github.com/drizzle-team/drizzle-orm/issues/1083) — **$30** · bounty 1140d old · competition **MEDIUM** (16 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [drizzle-team/drizzle-orm#554](https://github.com/drizzle-team/drizzle-orm/issues/554) — **$30** · bounty 1140d old · competition **MEDIUM** (17 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
 - [drizzle-team/drizzle-orm#376](https://github.com/drizzle-team/drizzle-orm/issues/376) — **$50** · bounty 1140d old · competition **MEDIUM** (10 attempts) · maintainer **UNKNOWN** · payout _NOT_CHECKED_ · $0 _NOT_CHECKED_
